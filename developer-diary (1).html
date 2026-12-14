@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Diary | Prateek Shukla</title>
+  <meta name="description" content="Developer Diary of Prateek Shukla documenting projects, learning journey and experiences.">
+  <meta name="keywords" content="Developer Diary, Prateek Shukla, Java, Web Development, Shuprama Tiffin, Portfolio">
+  <meta name="author" content="Prateek Shukla">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#2563EB">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/developer-diary.css">
+</head>
+
+<body>
+  <div class="reading-progress"></div>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">PS</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="certificate.html">Certificate</a></li>
+        <li><a href="developer-diary.html" class="active">Developer Diary</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+          <i class="fa-solid fa-circle-half-stroke"></i>
+        </button>
+        <a href="assets/resume.pdf" download class="resume-btn">Resume</a>
+        <button class="menu-btn" aria-label="Toggle menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="dd-hero">
+    <div class="container">
+      <div class="dd-pill"><i class="fa-solid fa-book-open"></i> Developer Diary</div>
+      <h1>Every Great Developer Has <span>A Story Behind The Code.</span></h1>
+      <p class="dd-hero-sub">
+        Real notes from my software journey—what I built, what broke along the way, and what kept improving after shipping.
+      </p>
+      <div class="dd-stats">
+        <div class="dd-stat-box">
+          <strong>02</strong>
+          <span>Published Entries</span>
+        </div>
+        <div class="dd-stat-box">
+          <strong>10 Jul 2025</strong>
+          <span>First Project Shipped</span>
+        </div>
+        <div class="dd-stat-box">
+          <strong>∞</strong>
+          <span>Active Learning Log</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workspace -->
+  <section class="dd-workspace">
+    <div class="container dd-layout">
+      <!-- Left Timeline -->
+      <aside class="dd-sidebar" aria-label="Journey Timeline">
+        <h2>Journey Timeline</h2>
+        <ul class="dd-timeline">
+          <li class="active" data-entry-target="entry-001">
+            <a href="#entry-001">
+              <span class="dd-tl-date">18 Jul 2026 • Entry #001</span>
+              <span class="dd-tl-title">Portfolio Website Launch</span>
+            </a>
+          </li>
+          <li data-entry-target="entry-002">
+            <a href="#entry-002">
+              <span class="dd-tl-date">10 Jul 2025 • Entry #002</span>
+              <span class="dd-tl-title">Shuprama Tiffin (Ongoing)</span>
+            </a>
+          </li>
+          <li>
+            <div class="dd-tl-soon">
+              <span class="dd-tl-date">Coming Soon</span>
+              <span class="dd-tl-title">Java Learning Journey</span>
+            </div>
+          </li>
+          <li>
+            <div class="dd-tl-soon">
+              <span class="dd-tl-date">Coming Soon</span>
+              <span class="dd-tl-title">First Internship Experience</span>
+            </div>
+          </li>
+          <li>
+            <div class="dd-tl-soon">
+              <span class="dd-tl-date">Coming Soon</span>
+              <span class="dd-tl-title">Library Management System</span>
+            </div>
+          </li>
+          <li>
+            <div class="dd-tl-soon">
+              <span class="dd-tl-date">Coming Soon</span>
+              <span class="dd-tl-title">Building Zevora</span>
+            </div>
+          </li>
+        </ul>
+      </aside>
+
+      <!-- Main Entries -->
+      <main class="dd-main">
+        <div class="dd-filter-bar">
+          <span class="dd-filter-label">Select entry to read:</span>
+          <div class="dd-filter-group" role="group" aria-label="Filter diary entries">
+            <button type="button" class="dd-filter-btn active" data-filter="all">All (2)</button>
+            <button type="button" class="dd-filter-btn" data-filter="entry-001">#001 Portfolio</button>
+            <button type="button" class="dd-filter-btn" data-filter="entry-002">#002 Shuprama Tiffin</button>
+          </div>
+        </div>
+
+        <!-- Entry #001 -->
+        <article class="dd-entry" id="entry-001">
+          <div class="dd-entry-top">
+            <div class="dd-tags-row">
+              <span class="dd-badge"><i class="fa-solid fa-code"></i> Entry #001</span>
+              <span class="dd-badge">Web Development</span>
+            </div>
+            <div class="dd-actions" role="group" aria-label="Entry #001 actions">
+              <button type="button" class="dd-action-btn dd-print-btn" aria-label="Print Entry #001">
+                <i class="fa-solid fa-print"></i>
+                <span>Print</span>
+              </button>
+              <button type="button" class="dd-action-btn dd-copy-btn" data-share-url="https://prateekshukla.site/developer-diary.html#entry-001" aria-label="Copy link to Entry #001">
+                <i class="fa-solid fa-link"></i>
+                <span class="dd-copy-text">Copy Link</span>
+              </button>
+            </div>
+          </div>
+
+          <h2 class="dd-entry-title">Launching My First Portfolio Website</h2>
+          <p class="dd-entry-meta">📅 18 July 2026 • ⏱ 5 min read • ✔ Published</p>
+          <p class="dd-entry-lead">
+            Every developer has a first milestone. For me, this portfolio is much more than a website—it documents my growth, problem-solving habits, and practical lessons in shipping real web pages.
+          </p>
+
+          <div class="dd-section">
+            <h3>Why I Built This Portfolio</h3>
+            <p>
+              I wanted a single place to showcase my work, document my progress, and build a clear identity online. Instead of just listing projects, I wanted visitors to see how I approach layouts, responsiveness, and continuous refinement.
+            </p>
+            <p>
+              While building it, I practiced responsive design, Git &amp; GitHub workflows, custom domain setup, and clean UI structure.
+            </p>
+            <blockquote class="dd-quote">
+              "Great software isn't built in a day. It is built one improvement at a time."
+            </blockquote>
+          </div>
+
+          <div class="dd-section">
+            <h3>The Journey Behind This Project</h3>
+            <p>
+              Every section was reviewed, tested, and refined across multiple iterations. Moving from rough drafts to a live custom domain taught me how UI polish, performance, and version control work together in practice.
+            </p>
+          </div>
+
+          <div class="dd-section">
+            <h3>Technologies Used</h3>
+            <div class="dd-tech-pills">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>GitHub Pages</span>
+              <span>Namecheap DNS</span>
+              <span>Responsive Design</span>
+              <span>SEO Basics</span>
+              <span>Open Graph</span>
+            </div>
+          </div>
+
+          <div class="dd-section">
+            <h3>Key Learnings</h3>
+            <div class="dd-learn-grid">
+              <div class="dd-learn-card">
+                <i class="fa-solid fa-code"></i>
+                <h4>Clean Code</h4>
+                <p>Readable, maintainable structure matters far more than clever shortcuts.</p>
+              </div>
+              <div class="dd-learn-card">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h4>Responsive Design</h4>
+                <p>Layouts must stay comfortable and legible across mobile, tablet, and desktop screens.</p>
+              </div>
+              <div class="dd-learn-card">
+                <i class="fa-solid fa-globe"></i>
+                <h4>Deployment</h4>
+                <p>Connecting DNS, hosting, and updates taught me how live sites stay reliable.</p>
+              </div>
+              <div class="dd-learn-card">
+                <i class="fa-solid fa-lightbulb"></i>
+                <h4>Problem Solving</h4>
+                <p>Every bug or layout glitch became a chance to understand the root cause.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="dd-section">
+            <h3>Project Links</h3>
+            <div class="dd-links">
+              <a href="https://prateekshukla.site" target="_blank" rel="noopener noreferrer" class="dd-link-btn primary">
+                <i class="fa-solid fa-globe"></i> Visit Portfolio
+              </a>
+              <a href="https://github.com/Prateekshukla328" target="_blank" rel="noopener noreferrer" class="dd-link-btn secondary">
+                <i class="fa-brands fa-github"></i> GitHub Repository
+              </a>
+            </div>
+          </div>
+
+          <div class="dd-footer-note">
+            <div>
+              <div class="dd-sign-label">Written with passion,</div>
+              <div class="dd-sign-name">Prateek Shukla</div>
+              <div class="dd-sign-role">B.Tech CSE Student • Full Stack Web Developer</div>
+            </div>
+            <a href="#entry-002" class="dd-next-jump">
+              <span>Next: Entry #002 Shuprama Tiffin</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Entry #002: Shuprama Tiffin -->
+        <article class="dd-entry" id="entry-002">
+          <div class="dd-entry-top">
+            <div class="dd-tags-row">
+              <span class="dd-badge"><i class="fa-solid fa-utensils"></i> Entry #002</span>
+              <span class="dd-badge">Full Stack Web Development</span>
+              <span class="dd-badge live"><i class="fa-solid fa-rotate"></i> Updates Ongoing</span>
+            </div>
+            <div class="dd-actions" role="group" aria-label="Entry #002 actions">
+              <button type="button" class="dd-action-btn dd-print-btn" aria-label="Print Entry #002">
+                <i class="fa-solid fa-print"></i>
+                <span>Print</span>
+              </button>
+              <button type="button" class="dd-action-btn dd-copy-btn" data-share-url="https://shupramatiffin.prateekshukla0610.workers.dev/" aria-label="Copy Shuprama Tiffin link">
+                <i class="fa-solid fa-link"></i>
+                <span class="dd-copy-text">Copy Link</span>
+              </button>
+            </div>
+          </div>
+
+          <h2 class="dd-entry-title">Building Shuprama Tiffin</h2>
+          <p class="dd-entry-meta">📅 Launched 10-07-2025 • 🔄 Updates Ongoing • ⏱ 6 min read • ✔ Active</p>
+          <p class="dd-entry-lead">
+            Shuprama Tiffin is a practical tiffin ordering and subscription management platform built for daily meal workflows—with continuous feature and UI updates still in progress.
+          </p>
+
+          <div class="dd-section">
+            <h3>Why I Built Shuprama Tiffin</h3>
+            <p>
+              Tracking daily meal orders, subscriptions, payments, and delivery updates manually gets messy fast. I built Shuprama Tiffin so customers can place orders and check history while order and status tracking stays organized.
+            </p>
+            <blockquote class="dd-quote">
+              "Shipping a live project on 10-07-2025 was just the start—ongoing updates based on real workflows are where the real engineering happens."
+            </blockquote>
+          </div>
+
+          <div class="dd-section">
+            <h3>The Journey Behind This Project</h3>
+            <p>
+              Launched on <strong>10-07-2025</strong>, this project took me from static pages into authentication, live order records, and practical workflow improvements.
+            </p>
+            <p>
+              Updates are still ongoing as I refine the UI, improve order and payment handling, and make day-to-day operations smoother.
+            </p>
+          </div>
+
+          <div class="dd-section">
+            <h3>Technologies Used</h3>
+            <div class="dd-tech-pills">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Firebase Authentication</span>
+              <span>Firebase</span>
+              <span>Google Apps Script</span>
+              <span>Google Sheets</span>
+              <span>Cloudflare Workers</span>
+              <span>Git &amp; GitHub</span>
+              <span>Responsive Design</span>
+            </div>
+          </div>
+
+          <div class="dd-section">
+            <h3>Key Learnings &amp; Ongoing Improvements</h3>
+            <div class="dd-learn-grid">
+              <div class="dd-learn-card">
+                <i class="fa-solid fa-user-shield"></i>
+                <h4>Firebase Auth &amp; Sessions</h4>
+                <p>Signed-in users can view their own order history cleanly and reliably.</p>
+              </div>
+              <div class="dd-learn-card">
+                <i class="fa-solid fa-table-list"></i>
+                <h4>Order &amp; Sheet Workflows</h4>
+                <p>Connected front-end actions with Google Apps Script and Google Sheets to track orders.</p>
+              </div>
+              <div class="dd-learn-card">
+                <i class="fa-solid fa-arrows-rotate"></i>
+                <h4>Continuous Updates</h4>
+                <p>Iterating on UI clarity, bug fixes, and workflow usability as real needs come up.</p>
+              </div>
+              <div class="dd-learn-card">
+                <i class="fa-solid fa-cloud-bolt"></i>
+                <h4>Fast Edge Hosting</h4>
+                <p>Deployed and updated smoothly on Cloudflare Workers with responsive layouts.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="dd-section">
+            <h3>Project Links</h3>
+            <div class="dd-links">
+              <a href="https://shupramatiffin.prateekshukla0610.workers.dev/" target="_blank" rel="noopener noreferrer" class="dd-link-btn primary">
+                <i class="fa-solid fa-utensils"></i> Visit Shuprama Tiffin
+              </a>
+              <a href="https://github.com/Prateekshukla328" target="_blank" rel="noopener noreferrer" class="dd-link-btn secondary">
+                <i class="fa-brands fa-github"></i> GitHub Repository
+              </a>
+            </div>
+          </div>
+
+          <div class="dd-footer-note">
+            <div>
+              <div class="dd-sign-label">Written with passion,</div>
+              <div class="dd-sign-name">Prateek Shukla</div>
+              <div class="dd-sign-role">B.Tech CSE Student • Full Stack Web Developer</div>
+            </div>
+            <a href="#entry-001" class="dd-next-jump">
+              <i class="fa-solid fa-arrow-up"></i>
+              <span>Back to Entry #001</span>
+            </a>
+          </div>
+        </article>
+      </main>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <div class="footer-about">
+        <h2>Prateek Shukla</h2>
+        <p>Thank you for visiting my Developer Diary. More projects, experiences and learning stories will be published here as I continue my journey.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="developer-diary.html">Developer Diary</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h3>Connect</h3>
+        <div class="social-icons">
+          <a href="https://github.com/Prateekshukla328" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/prateek-shukla-16771534b" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+          <a href="https://instagram.com/prateekshukla328" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+          <a href="mailto:prateekshukla0610@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Prateek Shukla • Every great developer has a story behind the code.</p>
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/developer-diary.js"></script>
+
+  <script id="diary-redesign-js">
+    (function () {
+      const filterBtns = document.querySelectorAll(".dd-filter-btn");
+      const entries = document.querySelectorAll(".dd-entry");
+      const timelineItems = document.querySelectorAll(".dd-timeline li[data-entry-target]");
+
+      function setActiveTimeline(targetId) {
+        timelineItems.forEach((li) => {
+          li.classList.toggle("active", li.dataset.entryTarget === targetId);
+        });
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const filter = btn.dataset.filter;
+          filterBtns.forEach((b) => b.classList.toggle("active", b === btn));
+
+          entries.forEach((entry) => {
+            const match = filter === "all" || entry.id === filter;
+            entry.classList.toggle("is-hidden", !match);
+          });
+
+          if (filter !== "all") {
+            setActiveTimeline(filter);
+            const target = document.getElementById(filter);
+            if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      timelineItems.forEach((li) => {
+        li.addEventListener("click", () => {
+          const targetId = li.dataset.entryTarget;
+          const allBtn = document.querySelector('.dd-filter-btn[data-filter="all"]');
+          if (allBtn && !allBtn.classList.contains("active")) {
+            allBtn.click();
+          }
+          setActiveTimeline(targetId);
+        });
+      });
+
+      document.querySelectorAll(".dd-print-btn").forEach((btn) => {
+        btn.addEventListener("click", () => window.print());
+      });
+
+      async function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          return true;
+        }
+        const temp = document.createElement("textarea");
+        temp.value = text;
+        temp.setAttribute("readonly", "");
+        temp.style.position = "fixed";
+        temp.style.opacity = "0";
+        document.body.appendChild(temp);
+        temp.select();
+        const ok = document.execCommand("copy");
+        document.body.removeChild(temp);
+        return ok;
+      }
+
+      document.querySelectorAll(".dd-copy-btn").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const url = btn.getAttribute("data-share-url") || window.location.href;
+          const label = btn.querySelector(".dd-copy-text");
+          const icon = btn.querySelector("i");
+          const orig = label ? label.textContent : "Copy Link";
+
+          try {
+            await copyText(url);
+            btn.classList.add("copied");
+            if (label) label.textContent = "Copied!";
+            if (icon) icon.className = "fa-solid fa-check";
+
+            clearTimeout(btn._reset);
+            btn._reset = setTimeout(() => {
+              btn.classList.remove("copied");
+              if (label) label.textContent = orig;
+              if (icon) icon.className = "fa-solid fa-link";
+            }, 2000);
+          } catch (_) {
+            if (label) label.textContent = "Failed";
+            setTimeout(() => {
+              if (label) label.textContent = orig;
+            }, 2000);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+
+</html>
